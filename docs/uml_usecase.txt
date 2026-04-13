@@ -1,0 +1,14 @@
+Use Case Summary (GETIS)
+Actors:
+- Customer
+- Administrator
+
+Use Cases:
+- View Destination Guides
+- View Travel Packages
+- Submit Booking Request
+- Manage Packages (Admin)
+- View Booking Records (Admin)
+- Analyze Sales Trends (Admin)
+- Validate Booking (Admin)
+- Generate Itinerary (Admin)
